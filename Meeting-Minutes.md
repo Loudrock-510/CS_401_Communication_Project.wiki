@@ -1,4 +1,4 @@
-9/16/25
+# 9/16/25
 All present (online)
 30 mins
 Create Github, Talk about SRS document, Mentioned specific requirements to expand (user login, networking), began delegating tasks and setting up next meetings
