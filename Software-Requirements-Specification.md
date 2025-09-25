@@ -62,9 +62,7 @@ technologies.
 - 3.1.4.4 Each message should be logged with a timestamp, sender ID, recipient ID(s), and message content.  
 - 3.1.4.5 Messages should be limited to a maximum of 1000(tbd) characters.  
 ## 3.2. EXTERNAL INTERFACE REQUIREMENTS
-- 3.2.1 The program should not include any databases, libraries, frameworks, or other
-technologies.  
-- 3.2.2 The Messaging should happen over TCP/IP.  
+- 3.2.2 The communication should happen over TCP/IP.  
 
 ## 3.3. INTERNAL INTERFACE REQUIREMENTS
 - 3.3.1 Error handling and retry mechanisms should be defined to prevent message loss or corruption.  
