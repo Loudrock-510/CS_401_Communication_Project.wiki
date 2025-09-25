@@ -56,7 +56,7 @@ technologies.
 - 3.1.3.3 Chat logs should only be accessible by users with IT/Admin privileges.  
 
 ### 3.1.4. Messaging Module Requirements
-- 3.1.4.1 Messages should only contain text supported by the Printable ASCII standard.  
+- 3.1.4.1 Messages should only contain text supported by the UTF-8 standard.  
 - 3.1.4.2 Once added to a chat, users should not be able to leave the conversation.  
 - 3.1.4.3 Users should be able to exchange direct messages between two users or participate in group chats with three or more users.  
 - 3.1.4.4 Each message should be logged with a timestamp, sender ID, recipient ID(s), and message content.  
