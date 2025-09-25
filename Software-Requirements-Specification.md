@@ -20,19 +20,20 @@ The Mine Pump Control System (MPC), is designed to monitor and pump flood water 
 ## 2.1. PRODUCT PERSPECTIVE
 
 ## 2.2. PRODUCT ARCHITECTURE
-The system will be organized into ___ major modules: the ___ module, the ___ module, and the _____ module.  
-**Note:** System architecture should follow standard OO design practices.
+The system will be organized into 3 major modules: the User module, the Server module, and the Messaging module.  
 
 ## 2.3. PRODUCT FUNCTIONALITY/FEATURES
 The high-level features of the system are as follows (see section 3 of this document for more detailed requirements that address these features):
 
 ## 2.4. CONSTRAINTS
-List appropriate constraints.  
-**Constraint example:** Since users may use any web browser to access the system, no browser-specific code is to be used in the system.
+- The program should not include any databases, libraries, frameworks, or other
+technologies.  
 
 ## 2.5. ASSUMPTIONS AND DEPENDENCIES
-List appropriate assumptions.  
-**Assumption Example:** It is assumed that the maximum number of users at a given time is 15,000.
+- It is assumed that the server is running when a user wants to connect.  
+- The Users device is dependent on have a Java Runtime Environment to run the Program.  
+- It is assumed that the User device has a network interface card to connect to the server.  
+**Assumption Example:** It is assumed that the maximum number of users at a given time is 15,000.  
 
 # 3. SPECIFIC REQUIREMENTS
 
@@ -40,7 +41,7 @@ List appropriate assumptions.
 
 ### 3.1.1. Common Requirements
 - 3.1.1.1 Privacy will be minimized in the system design where all administrators will have read access to all chat logs but must not be able to modify the logs.  
-- 3.1.1.2 The server should run 24/7.  
+- 3.1.1.2    
 - 3.1.1.3 The system should support both synchronous and asynchronous communication.  
 - 3.1.1.4 The application should be scalable to a large number of users with little or no difference in runtime.  
 - 3.1.1.5 All users should be able to interact with the application through a GUI implementation.  
@@ -59,9 +60,9 @@ List appropriate assumptions.
 - 3.1.4.2 Once added to a chat, users should not be able to leave the conversation.  
 - 3.1.4.3 Users should be able to exchange direct messages between two users or participate in group chats with three or more users.  
 - 3.1.4.4 Each message should be logged with a timestamp, sender ID, recipient ID(s), and message content.  
-- 3.1.4.5 Messages should be limited to a maximum of 1000 characters.  
+- 3.1.4.5 Messages should be limited to a maximum of 1000(tbd) characters.  
 ## 3.2. EXTERNAL INTERFACE REQUIREMENTS
-- 3.2.1 The messaging program should not include any databases, libraries, frameworks, or other
+- 3.2.1 The program should not include any databases, libraries, frameworks, or other
 technologies.  
 - 3.2.2 The Messaging should happen over TCP/IP.  
 
