@@ -50,7 +50,6 @@ List appropriate assumptions.
 - 3.1.2.3 IT users should be able to create new users, picking a unique username, password, and ID.  
 - 3.1.2.4 Users should be notified of new messages.  
 ### 3.1.3. Server Module Requirements
-Provide module specific requirements as appropriate.    
 - 3.1.3.1 Chat logs should be immutable and cannot be deleted.  
 - 3.1.3.2 Chat logs should be accessible asynchronously.  
 - 3.1.3.3 Chat logs should only be accessible by users with IT/Admin privileges.  
