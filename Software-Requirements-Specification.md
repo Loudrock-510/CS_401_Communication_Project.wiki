@@ -62,9 +62,9 @@ Provide module specific requirements as appropriate.
 - 3.1.4.4 Each message should be logged with a timestamp, sender ID, recipient ID(s), and message content.  
 - 3.1.4.5 Messages should be limited to a maximum of 1000 characters.  
 ## 3.2. EXTERNAL INTERFACE REQUIREMENTS
-Provide module specific requirements as appropriate.  
-**Example:**  
-- 3.2.1 The system must provide an interface to the University billing system administered by the Bursar’s office so that students can be automatically billed for the courses in which they have enrolled. The interface is to be in a comma-separated text file containing the following fields: student id, course id, term id, action. Where “action” is whether the student has added or dropped the course. The file will be exported nightly and will contain new transactions only.
+- 3.2.1 The messaging program should not include any databases, libraries, frameworks, or other
+technologies.  
+- 3.2.2 The Messaging should happen over TCP/IP.  
 
 ## 3.3. INTERNAL INTERFACE REQUIREMENTS
 - 3.3.1 Error handling and retry mechanisms should be defined to prevent message loss or corruption.  
