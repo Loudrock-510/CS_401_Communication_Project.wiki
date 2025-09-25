@@ -6,3 +6,7 @@ Create Github, Talk about SRS document, Mentioned specific requirements to expan
 Brian, Kyle, Nathan (online)  
 60 mins  
 Expanding on our previous made requirement to fit the formatting of the SRS document. Brainstorm potential classes.  
+# 9/24/25
+All present (online)  
+60 mins   
+Discussed/expanded on requirements, the 5 classes, and use cases, Delegated tasks (Use case diagram-Brian, Sequence Diagrams-Matthew, Use case requirements-Nathan, Use case specification - Kyle).
