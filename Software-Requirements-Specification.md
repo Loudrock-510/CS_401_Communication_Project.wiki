@@ -1,16 +1,16 @@
 # 1. PURPOSE
 
 # 1.1. SCOPE
-This document will catalog the user, system, and hardware requirements for the MPC system. It will not, however, document how these requirements will be implemented.
+This document will catalog the user, system, and hardware requirements for the communication application. It will not, however, document how these requirements will be implemented.
 
 # 1.2. DEFINITIONS, ACRONYMS, ABBREVIATIONS
-List any acronyms, terms etc. that need to be defined.
+
 
 # 1.3. REFERENCES
-- Use Case Specification Document – Step 2 in assignment description  
-- UML Use Case Diagrams Document – Step 3 in assignment description  
-- Class Diagrams – Step 5 in assignment description  
-- Sequence Diagrams – Step 6 in assignment description  
+- Use Case Specification Document – pg. X
+- UML Use Case Diagrams Document – pg. X
+- Class Diagrams – pg. X 
+- Sequence Diagrams – pg. X 
 
 # 1.4. OVERVIEW
 The Mine Pump Control System (MPC), is designed to monitor and pump flood water out of mine shafts. As underground mining operations take place far below the water table, flooding into mine galleries and shafts is an ever-present danger.
@@ -41,10 +41,9 @@ technologies.
 
 ### 3.1.1. Common Requirements
 - 3.1.1.1 Privacy will be minimized in the system design where all administrators will have read access to all chat logs but must not be able to modify the logs.  
-- 3.1.1.2    
-- 3.1.1.3 The system should support both synchronous and asynchronous communication.  
-- 3.1.1.4 The application should be scalable to a large number of users with little or no difference in runtime.  
-- 3.1.1.5 All users should be able to interact with the application through a GUI implementation.  
+- 3.1.1.2 The system should support both synchronous and asynchronous communication.  
+- 3.1.1.3 The application should be scalable to a large number of users with little or no difference in runtime.  
+- 3.1.1.4 All users should be able to interact with the application through a GUI implementation.  
 ### 3.1.2. User Module Requirements
 - 3.1.2.1 Users should be allowed to log in using their issued ID and PIN, both of which are alphanumeric strings between 6 and 20 characters in length.  
 - 3.1.2.2 IT/Admins should be able to log in through the same system.  
