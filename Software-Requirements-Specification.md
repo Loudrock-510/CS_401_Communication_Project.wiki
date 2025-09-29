@@ -13,7 +13,7 @@ This document will catalog the user, system, and hardware requirements for the c
 - Sequence Diagrams – pg. X 
 
 # 1.4. OVERVIEW
-The Mine Pump Control System (MPC), is designed to monitor and pump flood water out of mine shafts. As underground mining operations take place far below the water table, flooding into mine galleries and shafts is an ever-present danger.
+The application is a client-server messaging system designed to be scalable to a large number of users. The system supports both direct messaging between two users and group messaging with three or more participants. To ensure accountability and security, the application maintains immutable chat logs that record message content, sender and recipient IDs, and timestamps.
 
 # 2. OVERALL DESCRIPTION
 
@@ -61,7 +61,7 @@ technologies.
 - 3.1.4.4 Each message should be logged with a timestamp, sender ID, recipient ID(s), and message content.  
 - 3.1.4.5 Messages should be limited to a maximum of 1000(tbd) characters.  
 ## 3.2. EXTERNAL INTERFACE REQUIREMENTS
-- 3.2.2 The communication should happen over TCP/IP.  
+- 3.2.1 The communication should happen over TCP/IP.  
 
 ## 3.3. INTERNAL INTERFACE REQUIREMENTS
 - 3.3.1 Error handling and retry mechanisms should be defined to prevent message loss or corruption.  
