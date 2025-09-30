@@ -10,3 +10,6 @@ Expanding on our previous made requirement to fit the formatting of the SRS docu
 All present (online)  
 60 mins   
 Discussed/expanded on requirements, the 5 classes, and use cases, Delegated tasks (Use case diagram-Brian, Sequence Diagrams-Matthew, Use case requirements-Nathan, Use case specification - Kyle).
+# 9/29/25
+All present (online)
+Discussed our delegated task for completion. Started Phase 1 presentation slide show.
