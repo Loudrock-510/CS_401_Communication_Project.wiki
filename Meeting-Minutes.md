@@ -12,7 +12,7 @@ All present (online)
 Discussed/expanded on requirements, the 5 classes, and use cases, Delegated tasks (Use case diagram-Brian, Sequence Diagrams-Matthew, Use case requirements-Nathan, Use case specification - Kyle).
 # 9/29/25
 All present (online)
-30 mins
+30 mins  
 Discussed our delegated task for completion. Started Phase 1 presentation slide show.
 # 10/1/25
 All present (online)
