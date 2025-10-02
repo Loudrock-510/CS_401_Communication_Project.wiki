@@ -15,6 +15,8 @@ All present (online)
 30 mins
 Discussed our delegated task for completion. Started Phase 1 presentation slide show.
 # 10/1/25
-All present (online) \n
+All present (online)
+
 45 mins
+
 Talked about slides and presentation order. Also made sure UML documents looked good for the SRS, and talked about requirements for the application.
