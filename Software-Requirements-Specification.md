@@ -60,7 +60,7 @@ technologies.
 - 3.1.4.2 Once added to a chat, users should not be able to leave the conversation.  
 - 3.1.4.3 Users should be able to exchange direct messages between two users or participate in group chats with three or more users.  
 - 3.1.4.4 Each message should be logged with a timestamp, sender ID, recipient ID(s), and message content.  
-- 3.1.4.5 Messages should be limited to a maximum of 1000(tbd) characters.  
+- 3.1.4.5 Messages should be limited to a maximum of 1000 characters.  
 ## 3.2. EXTERNAL INTERFACE REQUIREMENTS
 - 3.2.1 The communication should happen over TCP/IP.  
 
