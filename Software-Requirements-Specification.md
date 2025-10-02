@@ -48,7 +48,8 @@ technologies.
 - 3.1.2.1 Users should be allowed to log in using their issued ID and PIN, both of which are alphanumeric strings between 6 and 20 characters in length.  
 - 3.1.2.2 IT/Admins should be able to log in through the same system.  
 - 3.1.2.3 IT users should be able to create new users, picking a unique username, password, and ID.  
-- 3.1.2.4 Users should be notified of new messages.  
+- 3.1.2.4 Users should be notified of new messages. 
+- 3.1.2.5 Users will be assigned roles (IT or non-IT) upon successful login using credentials provided by IT 
 ### 3.1.3. Server Module Requirements
 - 3.1.3.1 Chat logs should be immutable and cannot be deleted.  
 - 3.1.3.2 Chat logs should be accessible asynchronously.  
