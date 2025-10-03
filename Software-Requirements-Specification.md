@@ -41,7 +41,7 @@ technologies.
 
 ### 3.1.1. Common Requirements
 - 3.1.1.1 Privacy will be minimized in the system design where all administrators will have read access to all chat logs but must not be able to modify the logs.  
-- 3.1.1.2 The system should support both synchronous and asynchronous communication.  
+- 3.1.1.2 The system should support both synchronous communication (real-time message delivery and display when both users are online) and asynchronous communication(in a situation where the other user is offline).  
 - 3.1.1.3 The application should be scalable to a large number of users with little or no difference in runtime.  
 - 3.1.1.4 All users should be able to interact with the application through a GUI implementation.  
 ### 3.1.2. User Module Requirements
@@ -49,7 +49,7 @@ technologies.
 - 3.1.2.2 IT/Admins should be able to log in through the same system.  
 - 3.1.2.3 IT users should be able to create new users, picking a unique username, password, and ID.  
 - 3.1.2.4 Users should be notified of new messages. 
-- 3.1.2.5 Users will be assigned roles (IT or non-IT) upon successful login using credentials provided by IT 
+- 3.1.2.5 Users will be assigned roles (IT or non-IT) upon successful login using credentials provided by IT.
 ### 3.1.3. Server Module Requirements
 - 3.1.3.1 Chat logs should be immutable and cannot be deleted.  
 - 3.1.3.2 Chat logs should be accessible asynchronously.  
