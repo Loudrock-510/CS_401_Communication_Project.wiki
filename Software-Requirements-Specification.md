@@ -7,10 +7,10 @@ This document will catalog the user, system, and hardware requirements for the c
 
 
 # 1.3. REFERENCES
-- [Use Case Specification Document](url)
+- [Use Case Specification Document](https://github.com/Loudrock-510/CS_401_Communication_Project/blob/main/Files/Comms_Project_CS401_Group_7_UML_Use_Case_Diagram_2.png)
 - [UML Use Case Diagrams Document](url)
-- [Class Diagrams](url)
-- [Sequence Diagrams](url)
+- [Class Diagrams](https://github.com/Loudrock-510/CS_401_Communication_Project/blob/main/Files/User.png)
+- [Sequence Diagrams](https://github.com/Loudrock-510/CS_401_Communication_Project/blob/main/Files/CamScanner_10-01-2025_19.49_1.jpg)
 
 # 1.4. OVERVIEW
 The application is a client-server messaging system designed to be scalable to a large number of users. The system supports both direct messaging between two users and group messaging with three or more participants. To ensure accountability and security, the application maintains immutable chat logs that record message content, sender and recipient IDs, and timestamps.
