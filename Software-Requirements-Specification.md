@@ -1,3 +1,5 @@
+[SRS Document PDF](https://github.com/Loudrock-510/CS_401_Communication_Project/blob/main/Files/SRS_Document.docx.pdf)
+
 # 1. PURPOSE
 
 # 1.1. SCOPE
