@@ -7,10 +7,10 @@ This document will catalog the user, system, and hardware requirements for the c
 
 
 # 1.3. REFERENCES
-- Use Case Specification Document – pg. X
-- UML Use Case Diagrams Document – pg. X
-- Class Diagrams – pg. X 
-- Sequence Diagrams – pg. X 
+- [Use Case Specification Document](url)
+- [UML Use Case Diagrams Document](url)
+- [Class Diagrams](url)
+- [Sequence Diagrams](url)
 
 # 1.4. OVERVIEW
 The application is a client-server messaging system designed to be scalable to a large number of users. The system supports both direct messaging between two users and group messaging with three or more participants. To ensure accountability and security, the application maintains immutable chat logs that record message content, sender and recipient IDs, and timestamps.
