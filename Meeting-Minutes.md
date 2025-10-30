@@ -20,3 +20,7 @@ All present (online)
 45 mins
 
 Talked about slides and presentation order. Also made sure UML documents looked good for the SRS, and talked about requirements for the application.
+
+# 10/29/25
+All present (online)
+Discussed about the Design Phase, expanded on UML Diagrams and mainly the Class diagram discussing the GUI, Server, Client and User/Admin Class, deciding the methods and attributes together. Finishing up the Design Phase Presentation slides.
