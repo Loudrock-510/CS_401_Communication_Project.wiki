@@ -10,7 +10,7 @@ This document will catalog the user, system, and hardware requirements for the c
 
 # 1.3. REFERENCES
 - [Use Case Specification Document](https://github.com/Loudrock-510/CS_401_Communication_Project/blob/main/Files/Comms_Project_CS401_Group_7_UML_Use_Case_Diagram_2.png)
-- [UML Use Case Diagram Document](https://github.com/Loudrock-510/CS_401_Communication_Project/blob/main/Files/UseCaseDiagramVersion2_Oct_30_2025.PNG)
+- [UML Use Case Diagram Document](https://github.com/Loudrock-510/CS_401_Communication_Project/blob/main/Files/UseCaseDiagVersion3_Oct_31_2025.PNG)
 - [Class Diagrams](https://github.com/Loudrock-510/CS_401_Communication_Project/blob/main/Files/User.png)
 - [Sequence Diagrams](https://github.com/Loudrock-510/CS_401_Communication_Project/blob/main/Files/CamScanner_10-01-2025_19.49_1.jpg)
 
