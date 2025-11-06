@@ -27,5 +27,7 @@ Discussed about the Design Phase, expanded on UML Diagrams and mainly the Class 
 
 # 11/6/25
 All present (in-person)
+
 30 minutes
+
 Delegated tasks, worked on Gantt chart, set up Git, discussed implementation
