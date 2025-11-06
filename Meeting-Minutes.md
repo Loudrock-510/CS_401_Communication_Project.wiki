@@ -24,3 +24,8 @@ Talked about slides and presentation order. Also made sure UML documents looked 
 # 10/29/25
 All present (online)
 Discussed about the Design Phase, expanded on UML Diagrams and mainly the Class diagram discussing the GUI, Server, Client and User/Admin Class, deciding the methods and attributes together. Finishing up the Design Phase Presentation slides.
+
+# 11/6/25
+All present (in-person)
+30 minutes
+Delegated tasks, worked on Gantt chart, set up Git, discussed implementation
