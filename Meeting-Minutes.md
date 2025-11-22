@@ -31,3 +31,10 @@ All present (in-person)
 30 minutes
 
 Delegated tasks, worked on Gantt chart, set up Git, discussed implementation
+
+# 11/20/25
+Brian, Nathan, Matt (in-person, unplanned)
+
+20 minutes
+
+Delegated tasks, discussed implementation, talked through Client class and PacketHandler
