@@ -38,3 +38,24 @@ Brian, Nathan, Matt (in-person, unplanned)
 20 minutes
 
 Delegated tasks, discussed implementation, talked through Client class and PacketHandler
+
+# 11/30/25
+All present (virtual, unplanned)
+
+30 minutes
+
+Delegated tasks, discussed implementation
+
+# 12/1/25
+Nathan, Matt (virtual, unplanned)
+
+20 minutes
+
+Discussed clienthandler & Server
+
+# 12/1/25
+All present (virtual, unplanned)
+
+30 minutes
+
+Delegated tasks, discussed implementation
