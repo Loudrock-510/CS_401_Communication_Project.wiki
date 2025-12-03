@@ -70,4 +70,7 @@ Delegated tasks, discussed implementation
 # 12/1/25
 
 All present (after class)
+
+30 minutes
+
 Delegated tasks of finishing up JUnit, discussed about final product of gui and what needs to be added, and modified code.
