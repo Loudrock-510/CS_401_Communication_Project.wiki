@@ -74,3 +74,11 @@ All present (after class)
 30 minutes
 
 Delegated tasks of finishing up JUnit, discussed about final product of gui and what needs to be added, and modified code.
+
+# 12/1/25
+
+All Present(virtual, unplanned)
+
+1 hour
+
+Discussed about notification class and fixing final bugs with code.
